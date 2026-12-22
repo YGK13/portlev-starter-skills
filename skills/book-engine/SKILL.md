@@ -137,6 +137,8 @@ a concrete detail, a real number or name, one deliberately plain sentence. Keep 
 Re-run until clean (0% uncited plagiarism, AI-detection in a low human range). Log before/after in `de-ai-log.md`.
 3. **Read-aloud human pass.** The author's own voice is the final AI-detector. Non-negotiable.
 
+**Disclosure:** a low detector score does not replace honesty. Tell the student to check each agent's, publisher's and retailer's AI-use terms and to answer them truthfully. Never help them deny AI use.
+
 ---
 
 ## PHASE 8 — Assemble
