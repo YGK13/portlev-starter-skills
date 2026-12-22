@@ -19,3 +19,4 @@ jobs:
           python-version: "3.12"
       - run: pip install pyyaml
       - run: python .github/scripts/validate_skills.py
+      - run: bash tests/test_install.sh

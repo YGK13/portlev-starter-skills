@@ -612,7 +612,9 @@ Work the punch list top-down. Re-grade after every few fixes.
 
 4. Re-run the rewritten passage through QuillBot to confirm the AI score dropped. Repeat until clean.
 
-**QC check:** The finish line is: 0% uncited plagiarism matches, and AI-detection down to a low, human range across every chapter. Keep a `de-ai-log.md` noting each chapter's before/after scores. This log is also proof you can show a nervous publisher.
+**Disclosure:** A detector score is an editing aid, not proof of who wrote a passage and not a substitute for saying you used AI. Check the current AI-use terms of every agent, publisher and retailer you submit to, and answer them truthfully.
+
+**QC check:** The finish line is: 0% uncited plagiarism matches, and AI-detection down to a low, human range across every chapter. Keep a `de-ai-log.md` noting each chapter's before/after scores. This log records your editing work. It does not show that AI was not used.
 
 ## Step 7.3 — The read-aloud human pass (you, not the AI)
 

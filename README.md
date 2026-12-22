@@ -11,6 +11,9 @@ Three ready-made skills for [Claude Code](https://claude.com/claude-code). Built
 
 All three are self-contained. No plugins or other skills required.
 
+A skill is a set of instructions that Claude follows with your permissions. Read
+`skills/<name>/SKILL.md` before you install it.
+
 ## Easiest way to install (no technical skill needed)
 
 Open Claude Code and paste this, with the link on the end:
@@ -25,7 +28,14 @@ reopen it, and try one: type **"help me write a book"** or **"build me a company
 
 ## Manual install (if you prefer)
 
-Download this repo (green **Code** button → **Download ZIP**), unzip it, then:
+Get the files, either with git:
+
+```bash
+git clone https://github.com/YGK13/portlev-starter-skills.git
+cd portlev-starter-skills
+```
+
+or with the green **Code** button → **Download ZIP**, then unzip. Then:
 
 **Windows** — hold Shift, right-click inside the folder, "Open in Terminal", and run:
 
